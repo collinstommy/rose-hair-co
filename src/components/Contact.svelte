@@ -20,7 +20,7 @@
 				width="100%"
 				height="300"
 				id="gmap"
-				src="https://maps.google.com/maps?q=1429%20Colonial%20Blvd%20Suite%20102,%20Fort%20Myers,%20FL%2033907,%20United%20States&t=&z=15&ie=UTF8&iwloc=&output=embed"
+				src="https://maps.google.com/maps?q=8595%20College%20Pkwy,%20Fort%20Myers,%20FL%2033919,%20United%20States&t=&z=15&ie=UTF8&iwloc=&output=embed"
 				frameborder="0"
 				scrolling="no"
 				marginheight="0"
@@ -39,8 +39,8 @@
 		<div class="mb-7 md:mb-12">
 			<h2 class="mb-4">Address</h2>
 			<p>
-				1429 Colonial Blvd Suite 102<br />
-				Fort Myers, FL 33907 <br />
+				8595 College Pkwy<br />
+				Fort Myers, FL 33919 <br />
 				United States
 			</p>
 		</div>
